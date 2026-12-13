@@ -1,0 +1,87 @@
+# ============================
+# UI
+# ============================
+streamlit
+
+# ============================
+# Data Handling
+# ============================
+pandas
+numpy
+
+# ============================
+# PDF Processing
+# ============================
+pymupdf
+
+# ============================
+# DOCX Processing
+# ============================
+python-docx
+
+# ============================
+# Markdown Processing
+# ============================
+markdown
+beautifulsoup4
+
+# ============================
+# OCR (Images)
+# ============================
+pillow
+pytesseract
+
+# ============================
+# JSON (Built-in)
+# No installation required
+# ============================
+
+# ============================
+# Source Code Parsing
+# ============================
+tree_sitter
+
+# ============================
+# LangChain
+# ============================
+langchain
+langchain-community
+langchain-text-splitters
+
+# ============================
+# Embeddings
+# ============================
+sentence-transformers
+
+# ============================
+# Vector Database
+# ============================
+chromadb
+
+# ============================
+# Similarity & Evaluation
+# ============================
+scikit-learn
+
+# ============================
+# Token Counting
+# ============================
+tiktoken
+
+# ============================
+# Visualization
+# ============================
+plotly
+matplotlib
+
+# ============================
+# Utilities
+# ============================
+python-dotenv
+
+llama-index-core
+tree-sitter
+tree-sitter-language-pack
+openpyxl
+fastapi
+uvicorn

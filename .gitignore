@@ -1,0 +1,24 @@
+# Virtual environment
+myenv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Uploaded documents
+uploaded_files/
+backend/uploaded_files/
+
+# ChromaDB data
+backend/vectordb/chroma_db/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
